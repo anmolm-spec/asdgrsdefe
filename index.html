@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+<title>Sentinel Security Operations Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+
+</head>
+
+<body>
+
+<div class="container">
+
+<!-- Header -->
+<div class="header">
+
+    <div>
+        <h1>Sentinel Security Operations Dashboard</h1>
+        <p class="subtitle">
+            Real-Time User Activity & Credential Monitoring Platform
+        </p>
+    </div>
+
+    <div class="status">
+        ● LIVE MONITORING
+    </div>
+
+</div>
+
+<!-- Banner -->
+<div class="banner">
+    Security Monitoring Session Active
+</div>
+
+<!-- Dashboard Metrics -->
+<div class="dashboard">
+
+    <div class="card">
+        <h3>System Time</h3>
+        <p id="clock">--:--:--</p>
+    </div>
+
+    <div class="card">
+        <h3>Total Keys Captured</h3>
+        <p id="keyCount">0</p>
+    </div>
+
+    <div class="card">
+        <h3>Threat Level</h3>
+        <p id="threatLevel">LOW</p>
+    </div>
+
+    <div class="card">
+        <h3>User Activity Rate</h3>
+        <p id="wpm">0</p>
+    </div>
+
+</div>
+
+<!-- User Activity Section -->
+<section>
+
+    <h2 class="section-title">
+        User Activity Monitoring
+    </h2>
+
+    <textarea
+        id="typingBox"
+        placeholder="Begin typing to simulate monitored user activity..."
+    ></textarea>
+
+</section>
+
+<!-- Credential Section -->
+<section>
+
+    <h2 class="section-title">
+        Credential Monitoring Zone
+    </h2>
+
+    <input
+        type="password"
+        id="passwordField"
+        placeholder="Enter password for simulation"
+    >
+
+</section>
+
+<!-- Actions -->
+<section>
+
+    <h2 class="section-title">
+        Incident Response Actions
+    </h2>
+
+    <button id="clearLogsBtn">
+        Clear Logs
+    </button>
+
+    <button id="resetCounterBtn">
+        Reset Metrics
+    </button>
+
+    <button id="downloadBtn">
+        Download Evidence Report
+    </button>
+
+</section>
+
+<!-- Event Feed -->
+<section>
+
+    <h2 class="section-title">
+        Security Event Feed
+    </h2>
+
+    <div id="log"></div>
+
+</section>
+
+<!-- Footer -->
+<div class="footer">
+
+    <span>
+        Sentinel SOC Dashboard v1.0
+    </span>
+
+    <span>
+        Training Environment
+    </span>
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
